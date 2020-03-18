@@ -10,7 +10,7 @@
     "test": "jest",
     "lint": "npx eslint --fix -c .eslintrc",
     "prebuild": "rimraf dist && npm run test",
-    "build": "rollup -c",
+    "build": "node init && rollup -c",
     "try": "node tester.js"
   },
   "repository": {
