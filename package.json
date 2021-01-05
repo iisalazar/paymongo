@@ -10,8 +10,8 @@
     "test": "jest",
     "lint": "npx eslint src --fix -c .eslintrc",
     "prebuild": "rimraf dist && npm run test",
-    "build": "rollup -c",
-    "build:only": "rollup -c",
+    "build": "node init && rollup -c",
+    "build:only": "node init && rollup -c",
     "try": "node tester.js"
   },
   "repository": {
@@ -43,6 +43,6 @@
     "rollup-plugin-uglify": "^6.0.4"
   },
   "dependencies": {
-    "request": "^2.88.2"
+    "bent": "^7.3.1"
   }
 }
