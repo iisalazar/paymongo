@@ -9,7 +9,7 @@
   "scripts": {
     "test": "jest",
     "prebuild": "rimraf dist && npm run test",
-    "build": "node init && rollup -c",
+    "build": "rollup -c",
     "try": "node tester.js"
   },
   "repository": {
